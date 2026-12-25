@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wakey Nap</string>
+    <string name="tagline">Set your destination. Get an arrival alert.</string>
+    <string name="trust_badge">Test your alarm before travelling</string>
+
+    <!-- Destination Selection -->
+    <string name="search_hint">Shop, landmark, street or stop</string>
+    <string name="drop_pin_hint">Tap the map or search for a stop in India</string>
+    <string name="saved_places_title">Saved places (long-press to save)</string>
+    <string name="place_home">Home</string>
+    <string name="place_office">Office</string>
+    <string name="place_college">College</string>
+    <string name="place_custom">+ Custom</string>
+
+    <!-- Radius Selection -->
+    <string name="radius_title">Wake me within</string>
+    <string name="radius_subtitle">Straight-line distance • Choose more for fast trains</string>
+    <string name="radius_200m">200m</string>
+    <string name="radius_500m">500m</string>
+    <string name="radius_600m">600m</string>
+    <string name="radius_1km">1 km</string>
+    <string name="radius_custom_label">Custom distance: %1$d meters</string>
+
+    <!-- Alarm Sound -->
+    <string name="alarm_sound_title">Alarm Tone</string>
+    <string name="alarm_sound_default">System alarm (offline fallback)</string>
+    <string name="alarm_sound_gentle">Gentle Chime</string>
+    <string name="alarm_sound_custom">Select Custom MP3</string>
+    <string name="test_sound">Test tone</string>
+    <string name="stop_preview">Stop</string>
+
+    <!-- Trip Action -->
+    <string name="start_trip_button">Start trip</string>
+    <string name="active_trip_title">Trip active</string>
+    <string name="distance_remaining">Distance Remaining</string>
+    <string name="eta_label">Estimated Arrival</string>
+    <string name="cancel_trip">Cancel Trip</string>
+    <string name="snooze_trip">Open alarm</string>
+
+    <!-- Alarm Triggered -->
+    <string name="alarm_title">Your stop is near!</string>
+    <string name="alarm_subtitle">You have arrived within %1$s of your destination.</string>
+    <string name="dismiss_alarm">I\'m Awake (Dismiss)</string>
+    <string name="snooze_alarm">Snooze 1 minute</string>
+
+    <!-- Permissions -->
+    <string name="perm_location_title">Always-On Location</string>
+    <string name="perm_location_desc">Wakey Nap needs background location access to calculate your distance while you sleep and wake you up reliably.</string>
+    <string name="perm_notification_title">High-Priority Notifications</string>
+    <string name="perm_notification_desc">Required to keep the background journey monitor active and sound alarms over the lock screen.</string>
+    <string name="perm_audio_title">Audio Storage Access</string>
+    <string name="perm_audio_desc">Allows you to upload and use your favorite MP3 or custom alarm sound.</string>
+    <string name="perm_continue">Enable &amp; Continue</string>
+</resources>

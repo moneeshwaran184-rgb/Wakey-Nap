@@ -1,0 +1,24 @@
+<resources>
+    <color name="brand_primary">#FF75BA</color>
+    <color name="brand_primary_variant">#970747</color>
+    <color name="brand_secondary">#FA0077</color>
+    <color name="brand_accent">#9BFF32</color>
+    <color name="bg_main">#101010</color>
+    <color name="bg_surface">#171717</color>
+    <color name="bg_surface_elevated">#282828</color>
+    <color name="bg_surface_card">#382530</color>
+    <color name="bg_glass">#F92C1C25</color>
+    <color name="border_subtle">#656565</color>
+    <color name="border_focus">#FFAACE</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#D6D6D6</color>
+    <color name="text_tertiary">#D5B2C2</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="status_alarm">#FFB6D6</color>
+    <color name="status_alarm_glow">#40970747</color>
+    <color name="status_active">#FFB6D6</color>
+    <color name="status_warning">#FFB6D6</color>
+    <color name="radius_fill">#33970747</color>
+    <color name="radius_stroke">#970747</color>
+    <color name="user_pulse">#40970747</color>
+</resources>
